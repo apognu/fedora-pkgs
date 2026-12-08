@@ -1,5 +1,5 @@
 Name:           hyprgraphics
-Version:        0.7.0
+Version:        0.8.0
 Release:        1%{?dist}
 Summary:        Hyprland graphics and resource utilities
 License:        BSD-3-Clause
@@ -10,6 +10,7 @@ BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  ninja-build
 BuildRequires:  file-devel
+BuildRequires:  giflib-devel
 BuildRequires:  hyprutils-devel
 BuildRequires:  librsvg2-devel
 BuildRequires:  mesa-libGL-devel
