@@ -1,6 +1,6 @@
 Name:           hyprcursor
 Version:        0.1.14
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        The hyprland cursor format, library and utilities
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/hyprcursor

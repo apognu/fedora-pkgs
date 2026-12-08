@@ -1,6 +1,6 @@
 Name:           hyprwire
 Version:        0.3.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        A fast and consistent wire protocol for IPC
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/hyprwire
