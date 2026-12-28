@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           slk
-Version:        0.68.1
+Version:        0.69.0
 Release:        1%{?dist}
 Summary:        Keyboard-driven Slack TUI
 License:        MIT
